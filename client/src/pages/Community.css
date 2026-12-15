@@ -1,0 +1,94 @@
+
+.community-page {
+  padding: 60px 8%;
+  min-height: 60vh;
+}
+
+.community-header {
+  margin-bottom: 35px;
+}
+
+.community-header h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.community-header p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.create-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px;
+  margin-bottom: 45px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.create-post-form h2 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.create-post-form input,
+.create-post-form select,
+.create-post-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.create-post-form textarea {
+  resize: vertical;
+}
+
+.create-post-form input:focus,
+.create-post-form select:focus,
+.create-post-form textarea:focus {
+  outline: 2px solid #166534;
+  outline-offset: 2px;
+}
+
+.create-post-form button {
+  align-self: flex-start;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 7px;
+  background-color: #166534;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-post-form button:hover {
+  background-color: #14532d;
+}
+
+.community-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.community-feed > h2 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+  .community-page {
+    padding: 45px 5%;
+  }
+
+  .create-post-form {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,35 @@
+
+.home-feed {
+  padding: 70px 8%;
+  background-color: #ffffff;
+}
+
+.home-feed > h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.home-feed-grid,
+.scholarship-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .home-feed-grid,
+  .scholarship-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .home-feed {
+    padding: 45px 5%;
+  }
+
+  .home-feed-grid,
+  .scholarship-grid {
+    grid-template-columns: 1fr;
+  }
+}

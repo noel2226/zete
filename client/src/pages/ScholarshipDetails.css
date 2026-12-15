@@ -1,0 +1,71 @@
+
+.scholarship-details {
+  min-height: 60vh;
+  padding: 60px 8%;
+}
+
+.back-link {
+  display: inline-block;
+  color: #166534;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.details-content {
+  max-width: 850px;
+  padding: 35px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.details-content h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.details-organization {
+  color: #6b7280;
+  margin-bottom: 35px;
+}
+
+.details-section {
+  margin-bottom: 30px;
+}
+
+.details-section h2,
+.deadline-section h2 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.details-section p,
+.deadline-section p {
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+.deadline-section {
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f0fdf4;
+}
+
+@media (max-width: 768px) {
+  .scholarship-details {
+    padding: 40px 5%;
+  }
+
+  .details-content {
+    padding: 24px;
+  }
+
+  .details-content h1 {
+    font-size: 27px;
+  }
+}

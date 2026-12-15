@@ -1,0 +1,81 @@
+.news-page > header {
+  margin-bottom: 32px;
+}
+
+.news-page > a,
+.news-page > header a,
+.news-article > a,
+.news-page > p a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.news-page > header a {
+  display: inline-block;
+  margin-top: 12px;
+}
+
+.news-feed {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+}
+
+.news-article {
+  max-width: 700px;
+  overflow-wrap: anywhere;
+}
+
+.news-byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.news-article .news-body {
+  margin: 24px 0;
+  white-space: pre-wrap;
+  color: var(--text);
+}
+
+.news-form {
+  max-width: 700px;
+  display: grid;
+  gap: 8px;
+}
+
+.news-form label {
+  font-weight: 600;
+}
+
+.news-form input,
+.news-form textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 12px;
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.news-form textarea {
+  resize: vertical;
+}
+
+.news-form button {
+  justify-self: start;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--primary);
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.news-form button:disabled {
+  opacity: 0.65;
+}

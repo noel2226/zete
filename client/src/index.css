@@ -1,0 +1,49 @@
+
+/* Global design variables */
+:root {
+  --primary: #166534;
+  --primary-dark: #14532d;
+  --primary-light: #f0fdf4;
+
+  --text: #374151;
+  --text-muted: #6b7280;
+  --heading: #111827;
+
+  --background: #ffffff;
+  --border: #e5e7eb;
+
+  --font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Apply consistent sizing to all elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Global page styling */
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-family);
+  color: var(--text);
+  background-color: var(--background);
+}
+
+/* React application container */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Global heading styles */
+h1,
+h2,
+h3 {
+  color: var(--heading);
+  font-family: var(--font-family);
+}
+
+/* Global paragraph styling */
+p {
+  margin: 0;
+}

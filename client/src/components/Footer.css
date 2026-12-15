@@ -1,0 +1,83 @@
+
+/* Main footer container */
+.footer {
+  background-color: #14532d;
+  color: #ffffff;
+  padding: 50px 8% 20px;
+}
+
+/* Main footer content layout */
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding-bottom: 40px;
+}
+
+/* Brand information */
+.footer-brand {
+  max-width: 300px;
+}
+
+.footer-brand h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  color: #dcfce7;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* Footer link sections */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Footer section headings */
+.footer-links h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* Individual footer links */
+.footer-links a {
+  color: #dcfce7;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+/* Footer link hover effect */
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Bottom copyright section */
+.footer-bottom {
+  border-top: 1px solid #34734b;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #dcfce7;
+  font-size: 13px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 5% 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
